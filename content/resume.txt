@@ -30,7 +30,7 @@ work and professional communication in English across engagements with the Unite
 
 - **AI & Data Science:** Machine Learning, Deep Learning, Reinforcement Learning, Generative
   AI / LLMs, prompt engineering, AI agents, subagents, multi-agent architectures, AI Fluency,
-  Model Context Protocol (MCP), Claude Code; production ML deployment.
+  Model Context Protocol (MCP), Claude Code, Open Code, pi.dev, LangChain, LangGraph; production ML deployment.
 - **Quantitative Research & Trading:** asset pricing, alpha research, time-series analysis,
   statistical arbitrage, portfolio optimization, factor models, risk management, walk-forward /
   Monte Carlo / out-of-sample validation, regime detection, signal generation, execution quality.
