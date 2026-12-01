@@ -92,7 +92,7 @@ export const onRequestPost: PagesFunction<Env> = async (ctx) => {
 
   const model = new ChatOpenAI({
     apiKey,
-    model: body.model || ctx.env.DEFAULT_MODEL || "nvidia/nemotron-3.5-lightning:free",
+    model: body.model || "nvidia/nemotron-3-ultra-550b-a55b:free" || "nvidia/nemotron-3.5-lightning:free",
     temperature: 0.6,
     streaming: true,
     configuration: {
