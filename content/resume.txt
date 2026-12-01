@@ -4,10 +4,11 @@
 Quantitative Developer · Quantitative Trader · AI & High-Performance Systems
 
 Location: Rosario, Santa Fe, Argentina (open to remote / hybrid / relocation)
+Phone: +54 341 742-0129
 Email: catalaniclaudiodamian@gmail.com
 LinkedIn: linkedin.com/in/claudio-catalani-quant
 GitHub: github.com/CatalaniCD
-Websites: quant-studio.pages.dev · bocho.work
+Websites: quant-studio.pages.dev · quant-solutions.pages.dev · bocho.work
 
 ## Professional Summary
 
@@ -34,10 +35,11 @@ work and professional communication in English across engagements with the Unite
 - **Quantitative Research & Trading:** asset pricing, alpha research, time-series analysis,
   statistical arbitrage, portfolio optimization, factor models, risk management, walk-forward /
   Monte Carlo / out-of-sample validation, regime detection, signal generation, execution quality.
-- **Engineering & Infrastructure:** Python (expert), JavaScript / Node.js, SQL / PostgreSQL, R,
-  asyncio, multithreading and multiprocessing, data pipelines and ETL, system design and
-  architecture, Docker, Git, CI/CD, Linux / Shell, AWS (EC2, Lambda), Cloudflare (Workers,
-  Pages), Vultr, test-driven development, debugging and performance tuning.
+- **Engineering & Infrastructure:** Python (expert), JavaScript / Node.js, TypeScript, SQL /
+  PostgreSQL, R, asyncio, multithreading and multiprocessing, data pipelines and ETL, system
+  design and architecture, Docker, Git, CI/CD, Linux / Shell, AWS (EC2, Lambda), Cloudflare
+  (Workers, Pages), Vultr, test-driven development, debugging and performance tuning;
+  libraries — scikit-learn, PyTorch, Keras, Pandas, NumPy, Matplotlib, Seaborn, Pytest.
 - **Trading Systems & Markets:** event-driven backtesting, FSM execution engines, asyncio
   WebSocket servers, order management, audit trails, real-time risk controls; exchange
   integrations — Binance, Bybit, IBKR, ccxt, Kalshi, Polymarket; prediction-market odds
@@ -49,12 +51,17 @@ work and professional communication in English across engagements with the Unite
 
 ### Forward Deployed Engineer — Bocho (Trabajo Inteligente) | 2026 – Present | Rosario / San Lorenzo
 Evaluates business processes to identify value vectors and implements agentic AI and
-automation to maximize productivity. Recent cases: a logistics company where agentic
-automation opened a new cash-flow stream and accelerated daily task execution (equivalent to
-avoiding three additional hires), and an electric-scaffolding company where automation of HR
-and materials-contract administration saved each of two managers six hours per week. Designs
-robust, explainable, production-ready digital products with strong data quality and integrity.
-Website: bocho.work.
+automation to maximize productivity. Recent engagements:
+- Maritime logistics company: agentic automation opened a new cash-flow stream and accelerated
+  daily task execution; built a smart office that keeps memory of office events and increased
+  paperwork throughput — equivalent to avoiding the hire of three additional full-time staff.
+- Electric-scaffolding company: automation of HR and materials-contract administration saved
+  each of two managers six hours per week.
+- Business Hub Personal Agent: extended the reach and memory of a business-hub manager serving
+  a pool of 50+ businesses — saving roughly 10 hours per week on orchestration, deal
+  evaluation, and agenda tracking.
+Designs robust, explainable, production-ready digital products with strong data quality and
+integrity. Website: bocho.work.
 
 ### Founder — Quant-Studio | 2026 – Present | Rosario
 Designs and operates AI-powered quantitative research and trading systems, covering the full
@@ -68,7 +75,7 @@ methods for asset pricing and high-frequency decision-making. Built end-to-end i
 data pipelines, research environment, event-driven backtesting engine, optimization layer, and
 live execution — with continuous performance monitoring and risk controls. Supervised development
 teams and collaborated remotely with counterparties in the United States and Asia. On Upwork
-(2018–present) rated Top Rated Plus with 1,000+ hours, 100% job success, and $60K+ earned,
+(2018–present) rated Top Rated Plus with 1,032+ hours, 100% job success, and $60K+ earned,
 delivering reinforcement-learning agents and predictive models for crypto, prediction markets,
 equities, and futures; refactoring AI-generated code for fintech and prop-trading teams; and
 integrating brokers (IBKR, Binance, ccxt) with alerting and dashboards.
@@ -89,7 +96,53 @@ Atlantic, leading teams of 6–16 people in mission-critical operations. Applied
 mathematics, simulation modeling, and real-time decision-making, with deep experience in
 complex-systems maintenance, personnel training, and accountability under pressure.
 
-## Selected Projects & Highlights
+## Selected Projects
+
+### Agentic AI, MCP & LangGraph
+- **agent-workspace-ui** (TypeScript, LangGraph) — Operator-friendly LangGraph workspace with
+  streaming chat, agent selection, thread management, scheduled runs, monitoring, and
+  human-in-the-loop review gates before actions are committed.
+  github.com/CatalaniCD/agent-workspace-ui
+- **rag-architecture** (TypeScript, LangChain) — Production-oriented Retrieval-Augmented
+  Generation reference: ingestion, chunking, embedding, retrieval, and answer synthesis.
+  github.com/CatalaniCD/rag-architecture
+- **deep-research-local** (Python, OpenRouter) — Local deep-research agent routed through
+  OpenRouter, enabling private research workflows across frontier and open models without
+  vendor lock-in. github.com/CatalaniCD/deep-research-local
+- **chrome-agent-mcp-light** (Python, MCP) — Model Context Protocol server exposing Chrome
+  DevTools Protocol tools so LLM agents can inspect and drive a real browser through a typed
+  interface. github.com/CatalaniCD/chrome-agent-mcp-light
+- **agentic-chat-openrouter** (HTML, OpenRouter) — Lightweight browser-based agentic chat
+  front-end with no heavy framework. github.com/CatalaniCD/agentic-chat-openrouter
+- **agentic-resume-assistant** (HTML, LangChain, Cloudflare Pages) — This bilingual, streaming
+  resume-review assistant; the same agentic pattern applied to a client-facing use case.
+  github.com/CatalaniCD/agentic-resume-assistant
+
+### Quantitative & Trading Infrastructure
+- **algo-trading-websocket** (Python, asyncio) — Real-time WebSocket execution layer that
+  normalizes streams from multiple venues and feeds an execution engine, covering reconnection,
+  heartbeat, order-state reconciliation, and latency monitoring.
+  github.com/CatalaniCD/algo-trading-websocket
+- **machine_learning** (Python) — Supervised, unsupervised, and reinforcement-learning
+  implementations and experiments used for model selection and feature engineering.
+  github.com/CatalaniCD/machine_learning
+- **furry-goggles** (Python) — Lightweight technical-analysis library of indicators and signal
+  helpers for strategy research and backtesting. github.com/CatalaniCD/furry-goggles
+- **linux-trading-ops** (Shell) — Provisioning, monitoring, and maintenance scripts for
+  Linux-based trading servers. github.com/CatalaniCD/linux-trading-ops
+- **IITBx C++ Algorithms** (C++) — Classic algorithms and data structures implemented in C++
+  from the IITBombayX programme.
+
+### Learning, Reference & Web
+- **design_patterns** (Python) — Creational, structural, and behavioural design-pattern examples
+  used when structuring larger Python codebases. github.com/CatalaniCD/design_patterns
+- **CS fundamentals** (Python) — Algorithms, data structures, and graph-theory references
+  supporting algorithm-heavy coursework (UC San Diego, Stanford) and quant-interview preparation.
+- **Quant freelancing website** (HTML) — Static site presenting quant-finance and
+  computational-mathematics freelancing; the early public project that led to quant-studio and
+  Bocho.
+
+## Selected Highlights
 
 - Built and operated end-to-end systematic trading systems spanning crypto, prediction markets,
   equities, and futures — data pipelines, research, event-driven backtesting, portfolio
@@ -119,14 +172,16 @@ complex-systems maintenance, personnel training, and accountability under pressu
   Science; Probability — The Science of Uncertainty and Data.
 - **Computer Science / Math:** Automata Theory (Stanford Online); Algorithmic Design and
   Techniques, Data Structures Fundamentals, Graph Algorithms, and NP-Complete Problems (UC San
-  Diego); Reinforcement Learning (RWTH Aachen); Bitcoin and Cryptocurrencies (UC Berkeley);
-  Operating Systems (Arizona State University).
+  Diego); Advanced Algorithmics and Graph Theory with Python (IMTx); Reinforcement Learning
+  (RWTH Aachen); Bitcoin and Cryptocurrencies (UC Berkeley); Operating Systems (Arizona State
+  University); Deep Learning Fundamentals with Keras (IBM).
 - **Finance:** Electronic Trading in Financial Markets (NYIF); Oxford Algorithmic Trading Programme.
 - **Entrepreneurship:** Technology Entrepreneurship: Lab to Market (HarvardX); The Start-up CFO;
   Venture Capital (RWTH Aachen).
 - **Systems / Arm / Linux:** Computer Architecture Essentials on Arm; Introduction to
   Microprocessors; Git for Distributed Software Development; Introduction to Node.js (Linux
-  Foundation); Shell Programming (IIT Bombay).
+  Foundation); Shell Programming and Programming Basics (IIT Bombay); JavaScript Basics and
+  Data Manipulation in JavaScript (UCDavisX).
 - **AI / Anthropic (Claude Academy):** Claude Code 101 and Claude Code in Action; Introduction to
   Model Context Protocol and MCP Advanced Topics; Introduction to Subagents; Introduction to Agent
   Skills; AI Fluency Framework & Foundations; AI Capabilities and Limitations. **LangChain:**

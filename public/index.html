@@ -241,7 +241,7 @@
         placeholder: "Type your query here...",
         send: "Send",
         switchTo: "ES",
-        greeting: (name) => `Hello! I'm MrBot, an AI representation of ${name}. Ask me about his background, skills, experience, education, or the roles he's targeting.`,
+        greeting: (name) => `Hello! I'm MrBot, an AI representation of ${name}. Ask me about his background, skills, experience, projects, education, or the roles he's targeting.`,
       },
       es: {
         title: "Desarrollador Cuantitativo | Ingeniero IA",
@@ -256,13 +256,14 @@
         placeholder: "Escribe tu consulta aquí...",
         send: "Enviar",
         switchTo: "EN",
-        greeting: (name) => `¡Hola! Soy MrBot, una representación IA de ${name}. Pregúntame por su trayectoria, habilidades, experiencia, formación o los roles que busca.`,
+        greeting: (name) => `¡Hola! Soy MrBot, una representación IA de ${name}. Pregúntame por su trayectoria, habilidades, experiencia, proyectos, formación o los roles que busca.`,
       },
     };
 
     const CATEGORIES = {
       en: [
         { label: "Experience", questions: ["What is your current role?", "Tell me about your work at Quant-Studio.", "What did you do in the Argentine Navy?"] },
+        { label: "Projects", questions: ["What projects have you built?", "Tell me about your agentic AI and MCP projects.", "Which quantitative or trading systems have you shipped?"] },
         { label: "AI & Data", questions: ["What AI and agentic tools do you use?", "How do you apply LLMs in production?", "What is your experience with MCP and Claude Code?"] },
         { label: "Quant & Trading", questions: ["Describe your quantitative trading experience.", "Which markets and exchanges have you integrated?", "How do you validate a trading strategy?"] },
         { label: "Education", questions: ["What are your MIT MicroMasters?", "Tell me about the Oxford Algorithmic Trading Programme.", "Which certifications do you hold?"] },
@@ -270,6 +271,7 @@
       ],
       es: [
         { label: "Experiencia", questions: ["¿Cuál es tu rol actual?", "Háblame de tu trabajo en Quant-Studio.", "¿Qué hiciste en la Armada Argentina?"] },
+        { label: "Proyectos", questions: ["¿Qué proyectos construiste?", "Háblame de tus proyectos de IA agéntica y MCP.", "¿Qué sistemas cuantitativos o de trading desarrollaste?"] },
         { label: "IA & Datos", questions: ["¿Qué herramientas de IA y agentes usás?", "¿Cómo aplicás LLMs en producción?", "¿Qué experiencia tenés con MCP y Claude Code?"] },
         { label: "Quant & Trading", questions: ["Describí tu experiencia en trading cuantitativo.", "¿Qué mercados y exchanges integraste?", "¿Cómo validás una estrategia de trading?"] },
         { label: "Educación", questions: ["¿Cuáles son tus MicroMasters del MIT?", "Háblame del Oxford Algorithmic Trading Programme.", "¿Qué certificaciones tenés?"] },
